@@ -36,7 +36,7 @@ const d = document.getElementById("numero4")
 const e = document.getElementById("numero5")
 const risultato = document.getElementById("risultato")
 const verificaBtn = document.getElementById("verifica")
-
+const resetBtn = document.getElementById("reset")
 
 
 benvenuto.innerHTML = "Benvenuto <br> Ti presento il gioco dei numeri" 
@@ -124,7 +124,8 @@ function gestioneContenuto(){
     const risultato = document.getElementById("risultato")
     risultato.classList.remove("d-none")
 
-
+    const resetBtn = document.getElementById("reset")
+    resetBtn.classList.remove("d-none")
     
     }
 
@@ -181,3 +182,6 @@ verificaBtn.addEventListener("click", function(){
 
 
 
+resetBtn.addEventListener("click", function(){
+    location.reload();
+})
